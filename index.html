@@ -3,29 +3,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio(Assignment 1)</title>
+    <title>My Portfolio(Assignment 2)</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <h1>Ojashvi</h1>
-    <ul>
-        <li><a href="./about.html">About</a></li>
-        <li><a href="./project.html">Projects</a></li>
-        <li><a href="./contact.html">Contact</a></li>
-    </ul>
-    <h2>Welcome To My Portfolio</h2>
-    <h4>Hello! I am a web development student. This is my personal portfolio website.</h4>
-    <h2>About Me</h2>
-    <img src="https://i.pinimg.com/236x/26/e5/3c/26e53cac1e2343b208605fb76d937d82.jpg" alt="Break">
-    <h4>I am passionate about learning web development and building creative projects</h4>
-    <h2>My Projects</h2>
-    <ul>
-        <li><b>Portfolio Website:</b> A personal one-page website to showcase your bio, skills and contact details.</li>
-        <li><b>Medium cl clone:</b>A simple blog layout that looks like medium, built only with HTML and CSS.</li>
-        <li><b>Birthday Form:</b> A creative greeting card webpage designed with HTML structure ad CSS styling.</li> 
-        <li><b>User Form:</b> A form webpage with fields like name,email and message for practicing form handling.</li>
-    </ul>
-    <h2>Technical Skills</h2>
-    <table border="1">
+<body id="top">
+
+    <h1>MY PORTFOLIO</h1>
+
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <hr>
+
+    <section id="about">
+        <h2>About Me</h2>
+
+        <img
+            src="https://png.pngtree.com/png-clipart/20220612/original/pngtree-female-face-avatar-in-circle-png-image_7965921.png"
+            height="270"
+            width="270"
+            alt="Profile avatar">
+
+        <p>
+            Hello! My name is Ojashvi Yadav.
+            I am learning web development and
+            this is my first portfolio website.
+        </p>
+    </section>
+
+    <hr>
+
+    <section id="skills">
+        <h2>Skills</h2>
+
+        <table border="1">
             <thead>
                 <tr>
                     <th>Skill</th>
@@ -48,23 +65,68 @@
                 </tr>
             </tbody>
         </table>
-    <h2>Contact Me</h2>
-    <form action="">
-        <div>
-            <label for="Fullname">Fullname:</label>
-            <input type="text" placeholder="Enter your Fullname" id="name" name="fullname" autofocus>
-        </div>
-        <div>
-            <label for="Email">Email:</label>
-            <input type="email" placeholder="Enter your email" id="email" name="email">
-        </div>
-        <div>
-            <label for="Message">Message:</label>
-            <input type="text" placeholder="Enter your Message" id="message" name="message">
-        </div>
-        <div>
-            <button type="submit">Send</button>
-        </div>
-    </form>
+    </section>
+
+    <hr>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <h3>Project 1</h3>
+        <p>A simple HTML and CSS webpage.</p>
+
+        <h3>Project 2</h3>
+        <p>Another awesome mini project.</p>
+    </section>
+
+    <hr>
+
+    <section id="contact">
+        <h2>Contact</h2>
+
+        <form action="#" method="post">
+            <div>
+                <label for="name">Full Name:</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="fullname"
+                    placeholder="Enter your full name"
+                    required>
+            </div>
+
+            <div>
+                <label for="email">Email:</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required>
+            </div>
+
+            <div>
+                <label for="message">Message:</label>
+                <textarea
+                    id="message"
+                    name="message"
+                    placeholder="Enter your message"
+                    rows="4"
+                    required></textarea>
+            </div>
+
+            <div>
+                <button type="submit">Send</button>
+            </div>
+        </form>
+    </section>
+
+    <hr>
+
+    <footer>
+        <a href="#top" class="back-to-top">⬆️ Back to top</a>
+    </footer>
+
 </body>
 </html>
+        
